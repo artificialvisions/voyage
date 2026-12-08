@@ -41,9 +41,9 @@
     var canvas = document.getElementById("game");
     var buildUrl = "Build";
     var config = {
-      dataUrl: buildUrl + "/5ba9fb1f956c7c468024d71f158f8c2f.data.unityweb",
+      dataUrl: buildUrl + "/5cbf175c0ed9838cd5b9b8832c101473.data.unityweb",
       frameworkUrl: buildUrl + "/a14c5eba52a3c49b1412f6b439fe7b14.framework.js.unityweb",
-      codeUrl: buildUrl + "/1d9c4d854fe7ff1985f7773d289b914a.wasm.unityweb",
+      codeUrl: buildUrl + "/c38ebc84d8d9ad592b5e60395180ce13.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "VS Studio",
       productName: "Voyage",
@@ -61,7 +61,7 @@
       document.getElementById("note").style.display = "block";
     } else {
     var script = document.createElement("script");
-    script.src = buildUrl + "/16247e5a065483e3f84ba653d3e1c612.loader.js";
+    script.src = buildUrl + "/502aae8e563e98510170bd0d177c1a54.loader.js";
     script.onload = function () {
       createUnityInstance(canvas, config, function (p) {
         document.getElementById("fill").style.width = (100 * p) + "%";
